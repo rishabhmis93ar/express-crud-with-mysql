@@ -19,8 +19,8 @@ A simple RESTful API for managing contacts built with **Node.js**, **Express**, 
 1. Clone the repository:
 
 ```bash
-git clone <your-repo-url>
-cd <your-repo-folder>
+git clone https://github.com/rishabhmis93ar/express-crud-with-mysql.git
+
 Install dependencies:
 npm install
 Make sure MySQL is running and you have created the database (see below).
